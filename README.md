@@ -4,5 +4,5 @@
 
 ### Don Gumayagay
 
-Lead engineer at **[Collo](https://collo.ph)** — property management software used across the Philippines.
+Software Engineer at **[Collo](https://collo.ph)** — since 2023.
 Co-founder of **LegalDex AI** — legal research for Filipino lawyers.
